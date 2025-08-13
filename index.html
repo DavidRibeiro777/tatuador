@@ -4,135 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>INK DISTRICT | Estúdio de Tatuagem Profissional</title>
+  <meta name="description" content="Estúdio de tatuagem profissional INK DISTRICT em São Paulo. Especializado em blackwork, realismo e designs exclusivos. Agende sua sessão com o tatuador Lucas Coelho.">
+  <meta name="keywords" content="tatuagem, tattoo, estúdio de tatuagem, São Paulo, blackwork, realismo, tatuador, Lucas Coelho, INK DISTRICT">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <style>
-     :root {
-      --primary: #ff2a2a;
-      --secondary: #1a1a1a;
-    }
-    body {
-      font-family: 'Archivo', sans-serif;
-      background-color: #0a0a0a;
-      color: #e5e5e5;
-    }
-    .font-title {
-      font-family: 'Archivo Black', sans-serif;
-    }
-    .text-stroke {
-      -webkit-text-stroke: 1px var(--primary);
-      color: transparent;
-    }
-    .skew-section {
-      transform: skewY(-3deg);
-    }
-    .skew-content {
-      transform: skewY(3deg);
-    }
-    .grain-overlay {
-      position: relative;
-    }
-    .grain-overlay::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100" height="100" filter="url(%23noise)" opacity="0.05"/></svg>');
-      pointer-events: none;
-      z-index: 1;
-    }
-    .tattoo-card {
-      transition: all 0.3s ease;
-      border: 1px solid #333;
-    }
-    .tattoo-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 25px rgba(255, 42, 42, 0.2);
-      border-color: var(--primary);
-    }
-    .ink-splatter {
-      position: absolute;
-      opacity: 0.1;
-      z-index: 0;
-    }
-    .bg-skull {
-      background-image: url('img/estudio.png');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-    }
-    .overlay {
-      position: absolute;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.5);
-      z-index: 1;
-    }
-    /* Estilos do menu mobile lateral */
-    .mobile-menu {
-      position: fixed;
-      top: 0;
-      right: -50%;
-      width: 50%;
-      height: 100vh;
-      background: rgba(10, 10, 10, 0.98);
-      backdrop-filter: blur(10px);
-      border-left: 1px solid #333;
-      z-index: 100;
-      transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-    .mobile-menu.open {
-      transform: translateX(-100%);
-    }
-    .mobile-menu-link {
-      position: relative;
-      transition: all 0.3s ease;
-    }
-    .mobile-menu-link::after {
-      content: '';
-      position: absolute;
-      bottom: -1px;
-      left: 0;
-      width: 0;
-      height: 2px;
-      background: #ff2a2a;
-      transition: width 0.3s ease;
-    }
-    .mobile-menu-link:hover::after {
-      width: 100%;
-    }
-    .menu-overlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(0, 0, 0, 0.5);
-      z-index: 99;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.3s ease;
-    }
-    .menu-overlay.active {
-      opacity: 1;
-      pointer-events: all;
-    }
-    .hamburger {
-      transition: all 0.3s ease;
-    }
-    .hamburger.open span:nth-child(1) {
-      transform: rotate(45deg) translate(5px, 5px);
-    }
-    .hamburger.open span:nth-child(2) {
-      opacity: 0;
-    }
-    .hamburger.open span:nth-child(3) {
-      transform: rotate(-45deg) translate(7px, -6px);
-    }
-  </style>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="overflow-x-hidden">
 
@@ -146,7 +24,7 @@
           <span class="text-3xl font-title text-white">DISTRICT</span>
           <span class="ml-2 px-2 py-1 bg-red-500 text-xs font-bold uppercase tracking-wide">STUDIO</span>
         </div>
-        
+
         <!-- Menu de navegação desktop -->
         <nav class="hidden md:flex space-x-8 items-center">
           <a href="#home" class="text-white hover:text-red-500 transition-colors font-bold uppercase text-sm tracking-wider">Home</a>
@@ -155,7 +33,7 @@
           <a href="#estudio" class="text-white hover:text-red-500 transition-colors font-bold uppercase text-sm tracking-wider">Estúdio</a>
           <a href="#contato" class="px-4 py-2 bg-red-500 hover:bg-red-600 text-white font-bold uppercase text-sm tracking-wider transition-colors">Agendar</a>
         </nav>
-        
+
         <!-- Mobile menu button -->
         <button id="menuToggle" class="md:hidden text-white focus:outline-none hamburger">
           <span class="block w-6 h-0.5 bg-white mb-1.5 transition-all"></span>
@@ -177,11 +55,11 @@
         <div class="flex items-center">
           <span class="text-xl font-title text-red-500">MENU</span>
         </div>
-        <button id="closeMenu" class="text-white text-xl">
+        <button id="closeMenu" class="text-white text-xl" aria-label="Fechar menu">
           <i class="fas fa-times"></i>
         </button>
       </div>
-      
+
       <!-- Navegação -->
       <nav class="flex-1 flex flex-col space-y-2 p-4">
         <a href="#home" class="mobile-menu-link text-lg font-bold uppercase text-white hover:text-red-500 transition-colors py-3">
@@ -200,55 +78,23 @@
           <i class="fas fa-calendar-alt mr-3 text-red-500"></i> Agendar
         </a>
       </nav>
-      
+
       <!-- Rodapé do menu -->
       <div class="border-t border-gray-800 p-4 mt-auto">
         <div class="flex justify-center space-x-4">
-          <a href="#" class="text-white hover:text-red-500 text-lg transition-colors">
+          <a href="https://www.instagram.com/inkdistrict/" target="_blank" rel="noopener noreferrer" class="text-white hover:text-red-500 text-lg transition-colors" aria-label="Instagram">
             <i class="fab fa-instagram"></i>
           </a>
-          <a href="#" class="text-white hover:text-red-500 text-lg transition-colors">
+          <a href="https://www.facebook.com/inkdistrict/" target="_blank" rel="noopener noreferrer" class="text-white hover:text-red-500 text-lg transition-colors" aria-label="Facebook">
             <i class="fab fa-facebook-f"></i>
           </a>
-          <a href="#" class="text-white hover:text-red-500 text-lg transition-colors">
+          <a href="https://wa.me/5511988888888" target="_blank" rel="noopener noreferrer" class="text-white hover:text-red-500 text-lg transition-colors" aria-label="WhatsApp">
             <i class="fab fa-whatsapp"></i>
           </a>
         </div>
       </div>
     </div>
   </div>
-     <script>
-    // Controle do menu mobile lateral
-    const menuToggle = document.getElementById('menuToggle');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const menuOverlay = document.getElementById('menuOverlay');
-    const closeButton = document.getElementById('closeMenu');
-    const menuLinks = document.querySelectorAll('.mobile-menu-link');
-    
-    // Abrir menu
-    menuToggle.addEventListener('click', () => {
-      mobileMenu.classList.add('open');
-      menuOverlay.classList.add('active');
-      menuToggle.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    });
-    
-    // Fechar menu
-    function closeMenu() {
-      mobileMenu.classList.remove('open');
-      menuOverlay.classList.remove('active');
-      menuToggle.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-    
-    closeButton.addEventListener('click', closeMenu);
-    menuOverlay.addEventListener('click', closeMenu);
-    
-    // Fechar ao clicar em um link
-    menuLinks.forEach(link => {
-      link.addEventListener('click', closeMenu);
-    });
-  </script>
 <!-- Seção Hero com Destaque no Fundo -->
 <section id="home" class="min-h-screen relative flex items-center justify-center bg-black overflow-hidden">
   <!-- Fundo mais visível com overlay controlado -->
@@ -262,12 +108,12 @@
       <span class="block">INK DISTRICT</span>
       <span class="text-red-500">TATTOO STUDIO</span>
     </h1>
-    
+
     <!-- Subtítulo -->
     <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
       Arte permanente executada com precisão. Sua história merece a melhor tatuagem.
     </p>
-    
+
     <!-- Call-to-Action -->
     <div class="flex flex-col sm:flex-row justify-center gap-4">
       <a href="#portfolio" class="px-8 py-3 bg-red-500 hover:bg-red-600 text-white font-medium uppercase text-sm tracking-wide transition-colors">
@@ -278,10 +124,10 @@
       </a>
     </div>
   </div>
-  
+
   <!-- Indicador de Scroll -->
   <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
-    <a href="#artista" class="text-white/80 hover:text-red-500 transition-colors">
+    <a href="#artista" aria-label="Rolar para a próxima seção" class="text-white/80 hover:text-red-500 transition-colors">
       <i class="fas fa-chevron-down animate-pulse"></i>
     </a>
   </div>
@@ -291,39 +137,39 @@
 <section id="artista" class="py-28 bg-black relative overflow-hidden">
   <!-- Efeito de tinta sutil -->
   <div class="absolute inset-0 opacity-5" style="background: radial-gradient(circle at 70% 30%, rgba(255,42,42,0.3) 0%, transparent 70%);"></div>
-  
+
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex flex-col lg:flex-row items-center gap-16">
       <!-- Foto do artista limpa -->
       <div class="relative lg:w-1/2 group">
         <div class="relative overflow-hidden border-l-4 border-red-500">
-          <img src="img/lucas.png" alt="Tatuador profissional" 
+          <img src="img/lucas.png" alt="Tatuador profissional"
                class="w-full h-auto transition-transform duration-700 group-hover:scale-105">
           <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-black/10 to-transparent"></div>
         </div>
-        
+
         <!-- Assinatura apenas -->
         <div class="absolute bottom-4 left-4 z-10">
           <div class="text-white font-title text-xl opacity-80 border-t-2 border-red-500 pt-2">LUCAS COELHO</div>
         </div>
       </div>
-      
+
       <!-- Conteúdo textual -->
       <div class="lg:w-1/2">
         <h2 class="text-4xl md:text-5xl font-title uppercase mb-8">
-          <span class="text-white">A Mente por Trás</span> 
+          <span class="text-white">A Mente por Trás</span>
           <span class="text-red-500 block">da Agulha</span>
         </h2>
-        
+
         <div class="space-y-6 text-gray-300">
           <p class="text-lg leading-relaxed border-l-2 border-red-500 pl-4">
             Com mais de <span class="text-red-500 font-medium">15 anos de experiência</span> na indústria da tatuagem, desenvolvi uma abordagem única que combina <span class="text-white font-medium">precisão técnica</span> com <span class="text-white font-medium">expressão artística</span>.
           </p>
-          
+
           <p class="text-lg leading-relaxed">
             Especializado em <span class="text-red-500">blackwork </span> e <span class="text-red-500">realismo sombreado</span>, cada projeto é tratado como uma peça de arte única. Minha filosofia é simples: se vai ficar na sua pele para sempre, merece ser excepcional.
           </p>
-          
+
           <!-- Especialidades -->
           <div class="grid grid-cols-2 gap-6 my-8">
             <div class="flex items-start">
@@ -335,7 +181,7 @@
                 <p class="text-sm">Cada peça é criada do zero para você</p>
               </div>
             </div>
-            
+
             <div class="flex items-start">
               <div class="bg-red-500 p-2 mr-4 flex-shrink-0">
                 <i class="fas fa-shield-alt text-white"></i>
@@ -345,7 +191,7 @@
                 <p class="text-sm">Equipamentos esterilizados e descartáveis</p>
               </div>
             </div>
-            
+
             <div class="flex items-start">
               <div class="bg-red-500 p-2 mr-4 flex-shrink-0">
                 <i class="fas fa-globe-americas text-white"></i>
@@ -355,19 +201,19 @@
                 <p class="text-sm">Formação com mestres internacionais</p>
               </div>
             </div>
-            
+
             <div class="flex items-start">
               <div class="bg-red-500 p-2 mr-4 flex-shrink-0">
                 <i class="fas fa-hand-holding-heart text-white"></i>
               </div>
               <div>
-                <h4 class="text-white font-bold uppercase text-sm mb-1">PROCESSO INDOLOR</h4>
+                <h4 class="text-white font-bold uppercase text-sm mb-1">CONFORTO MAXIMIZADO</h4>
                 <p class="text-sm">Técnicas que minimizam o desconforto</p>
               </div>
             </div>
           </div>
-          
-          
+
+
             </a>
           </div>
         </div>
@@ -382,13 +228,13 @@
     <!-- Cabeçalho -->
     <div class="text-center mb-20">
       <h2 class="text-4xl md:text-5xl font-title uppercase mb-6">
-        <span class="text-white">Galeria de</span> 
+        <span class="text-white">Galeria de</span>
         <span class="text-red-500">Tatuagens</span>
       </h2>
       <p class="text-gray-400 max-w-2xl mx-auto text-lg mb-8">
         Cada arte é uma colaboração única entre artista e cliente
       </p>
-      
+
       <!-- Filtros Simplificados -->
       <div class="flex flex-wrap justify-center gap-3 mb-12" id="portfolio-filters">
         <button class="filter-btn active px-5 py-2 bg-red-500 text-white text-sm font-bold uppercase tracking-wider" data-filter="all">
@@ -405,13 +251,13 @@
         </button>
       </div>
     </div>
-    
+
     <!-- Grid de Portfólio -->
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
       <!-- Item 1 - Blackwork -->
       <div class="portfolio-item group relative overflow-hidden" data-category="blackwork">
         <div class="aspect-square overflow-hidden">
-          <img src="img/blackwork.jpg" alt="Blackwork Tribal" 
+          <img src="img/blackwork.jpg" alt="Tatuagem blackwork abstrata no antebraço"
                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
         </div>
         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
@@ -422,11 +268,11 @@
           </div>
         </div>
       </div>
-      
+
       <!-- Item 2 - Realismo -->
       <div class="portfolio-item group relative overflow-hidden" data-category="realismo">
         <div class="aspect-square overflow-hidden">
-          <img src="img/realista.jpg" alt="Retrato Realista" 
+          <img src="img/realista.jpg" alt="Tatuagem realista de um rosto no braço"
                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
         </div>
         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
@@ -437,11 +283,11 @@
           </div>
         </div>
       </div>
-      
+
       <!-- Item 3 - Colorido -->
       <div class="portfolio-item group relative overflow-hidden" data-category="colorido">
         <div class="aspect-square overflow-hidden">
-          <img src="img/minimalist.jpg" alt="Minimalista" 
+          <img src="img/minimalist.jpg" alt="Tatuagem minimalista de um ramo de flores no braço"
                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
         </div>
         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
@@ -452,11 +298,11 @@
           </div>
         </div>
       </div>
-      
+
       <!-- Item 4 - Blackwork -->
       <div class="portfolio-item group relative overflow-hidden" data-category="blackwork">
         <div class="aspect-square overflow-hidden">
-          <img src="img/blackwork geometric.jpg" alt="Tatuagem geométrica" 
+          <img src="img/blackwork geometric.jpg" alt="Tatuagem blackwork com padrões geométricos e uma flor"
                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
         </div>
         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
@@ -467,11 +313,11 @@
           </div>
         </div>
       </div>
-      
+
       <!-- Item 5 - Realismo -->
       <div class="portfolio-item group relative overflow-hidden" data-category="realismo">
         <div class="aspect-square overflow-hidden">
-          <img src="img/realista 2.jpg" alt="Tatuagem minimalista" 
+          <img src="img/realista 2.jpg" alt="Tatuagem realista de um rosto feminino com detalhes"
                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
         </div>
         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
@@ -482,7 +328,7 @@
           </div>
         </div>
       </div>
-      
+
       <!-- Item 6 - CTA -->
       <div class="portfolio-item group relative overflow-hidden bg-black flex items-center justify-center border-2 border-dashed border-gray-700 hover:border-red-500 transition-colors">
         <div class="text-center p-8">
@@ -499,37 +345,6 @@
     </div>
   </div>
 </section>
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  const filterButtons = document.querySelectorAll('.filter-btn');
-  const portfolioItems = document.querySelectorAll('.portfolio-item');
-  
-  filterButtons.forEach(button => {
-    button.addEventListener('click', function() {
-      // Remove a classe 'active' de todos os botões
-      filterButtons.forEach(btn => {
-        btn.classList.remove('active', 'bg-red-500', 'text-white');
-        btn.classList.add('border', 'text-gray-300');
-      });
-      
-      // Adiciona a classe 'active' ao botão clicado
-      this.classList.add('active', 'bg-red-500', 'text-white');
-      this.classList.remove('border', 'text-gray-300');
-      
-      const filterValue = this.getAttribute('data-filter');
-      
-      // Filtra os itens
-      portfolioItems.forEach(item => {
-        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
-          item.style.display = 'block';
-        } else {
-          item.style.display = 'none';
-        }
-      });
-    });
-  });
-});
-</script>
 
   <!-- Seção do Estúdio -->
   <section id="estudio" class="py-24 bg-black relative overflow-hidden grain-overlay">
@@ -538,10 +353,10 @@ document.addEventListener('DOMContentLoaded', function() {
         <!-- Texto sobre o estúdio -->
         <div class="lg:w-1/2">
           <h2 class="text-4xl md:text-5xl font-title uppercase mb-6">
-            <span class="text-white">O</span> 
+            <span class="text-white">O</span>
             <span class="text-red-500">Estúdio</span>
           </h2>
-          
+
           <div class="prose prose-invert max-w-none mb-8">
             <p class="text-gray-300 mb-4">
               Nosso espaço foi meticulosamente projetado para oferecer a melhor experiência em tatuagem, combinando um ambiente criativo com os mais altos padrões de segurança e higiene.
@@ -550,7 +365,7 @@ document.addEventListener('DOMContentLoaded', function() {
               Equipado com tecnologia de ponta e materiais premium, cada sessão é realizada com atenção aos detalhes e compromisso com a excelência artística.
             </p>
           </div>
-          
+
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
             <div class="bg-gray-900 p-6 border-l-4 border-red-500">
               <h4 class="font-bold text-white mb-2 uppercase text-sm tracking-wider">Ambiente Esterilizado</h4>
@@ -570,17 +385,17 @@ document.addEventListener('DOMContentLoaded', function() {
             </div>
           </div>
         </div>
-        
+
         <!-- Galeria do estúdio -->
         <div class="lg:w-1/2 grid grid-cols-2 gap-4">
           <div class="border-2 border-gray-800">
-            <img src="img/maquina.jpg" alt="Estúdio de tatuagem" class="w-full h-full object-cover">
+            <img src="img/maquina.jpg" alt="Máquina de tatuagem profissional em cima de uma bancada" class="w-full h-full object-cover">
           </div>
           <div class="border-2 border-gray-800">
-            <img src="img/mesa.PNG" alt="Área de trabalho" class="w-full h-full object-cover">
+            <img src="img/mesa.PNG" alt="Bancada de trabalho do estúdio de tatuagem com equipamentos" class="w-full h-full object-cover">
           </div>
           <div class="col-span-2 border-2 border-gray-800">
-            <img src="img/estudio.png" alt="Sala de espera" class="w-full h-full object-cover">
+            <img src="img/estudio.png" alt="Interior do estúdio de tatuagem INK DISTRICT" class="w-full h-full object-cover">
           </div>
         </div>
       </div>
@@ -592,14 +407,14 @@ document.addEventListener('DOMContentLoaded', function() {
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-16">
       <h2 class="text-4xl md:text-5xl font-title uppercase mb-4">
-        <span class="text-white">Agende</span> 
+        <span class="text-white">Agende</span>
         <span class="text-red-500">Sua Tattoo</span>
       </h2>
       <p class="text-gray-400 max-w-2xl mx-auto">
         Pronto para transformar sua ideia em arte corporal? Preencha o formulário ou nos contate diretamente.
       </p>
     </div>
-    
+
     <div class="flex flex-col lg:flex-row gap-12">
       <!-- Formulário para WhatsApp -->
       <div class="lg:w-1/2">
@@ -614,7 +429,7 @@ document.addEventListener('DOMContentLoaded', function() {
               <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 focus:border-red-500 focus:outline-none text-white" placeholder="(11) 99999-9999">
             </div>
           </div>
-          
+
           <div>
             <label for="tattooType" class="block text-sm font-bold uppercase text-gray-300 mb-2">Tipo de Tatuagem</label>
             <select id="tattooType" name="tattooType" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 focus:border-red-500 focus:outline-none text-white">
@@ -625,33 +440,33 @@ document.addEventListener('DOMContentLoaded', function() {
               <option value="Outro">Outro</option>
             </select>
           </div>
-          
+
           <div>
             <label for="bodyPart" class="block text-sm font-bold uppercase text-gray-300 mb-2">Local no Corpo</label>
             <input type="text" id="bodyPart" name="bodyPart" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 focus:border-red-500 focus:outline-none text-white" placeholder="Braço, costas, perna...">
           </div>
-          
+
           <div>
             <label for="size" class="block text-sm font-bold uppercase text-gray-300 mb-2">Tamanho Aproximado (cm)</label>
             <input type="text" id="size" name="size" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 focus:border-red-500 focus:outline-none text-white" placeholder="10x15 cm">
           </div>
-          
+
           <div>
             <label for="message" class="block text-sm font-bold uppercase text-gray-300 mb-2">Descreva Sua Ideia</label>
             <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 focus:border-red-500 focus:outline-none text-white" placeholder="Descreva detalhes, referências, cores..."></textarea>
           </div>
-          
+
           <button type="submit" class="w-full px-6 py-4 bg-red-500 hover:bg-red-600 text-white font-bold uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
             <i class="fab fa-whatsapp"></i> Enviar para WhatsApp
           </button>
         </form>
       </div>
-      
+
       <!-- Informações de contato (mantido igual) -->
       <div class="lg:w-1/2">
         <div class="bg-black p-8 h-full border-l-4 border-red-500">
           <h3 class="text-2xl font-bold text-white mb-6">Informações de Contato</h3>
-          
+
           <div class="space-y-6">
             <div class="flex items-start">
               <div class="bg-red-500 p-3 mr-4 flex-shrink-0">
@@ -662,7 +477,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <p class="text-gray-400">Rua da Tinta, 123<br>Bairro Underground<br>São Paulo - SP</p>
               </div>
             </div>
-            
+
             <div class="flex items-start">
               <div class="bg-red-500 p-3 mr-4 flex-shrink-0">
                 <i class="fas fa-phone-alt text-white"></i>
@@ -672,7 +487,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <p class="text-gray-400">(11) 9999-9999<br>WhatsApp: (11) 98888-8888</p>
               </div>
             </div>
-            
+
             <div class="flex items-start">
               <div class="bg-red-500 p-3 mr-4 flex-shrink-0">
                 <i class="fas fa-envelope text-white"></i>
@@ -682,7 +497,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <p class="text-gray-400">contato@inkdistrict.com.br</p>
               </div>
             </div>
-            
+
             <div class="flex items-start">
               <div class="bg-red-500 p-3 mr-4 flex-shrink-0">
                 <i class="fas fa-clock text-white"></i>
@@ -693,20 +508,20 @@ document.addEventListener('DOMContentLoaded', function() {
               </div>
             </div>
           </div>
-          
+
           <div class="mt-8">
             <h4 class="text-sm font-bold uppercase text-gray-300 mb-4">Redes Sociais</h4>
             <div class="flex space-x-4">
-              <a href="https://www.instagram.com/" class="w-10 h-10 bg-gray-800 hover:bg-red-500 flex items-center justify-center transition-colors">
+              <a href="https://www.instagram.com/inkdistrict/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 bg-gray-800 hover:bg-red-500 flex items-center justify-center transition-colors">
                 <i class="fab fa-instagram text-white"></i>
               </a>
-              <a href="https://www.facebook.com/" class="w-10 h-10 bg-gray-800 hover:bg-red-500 flex items-center justify-center transition-colors">
+              <a href="https://www.facebook.com/inkdistrict/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 bg-gray-800 hover:bg-red-500 flex items-center justify-center transition-colors">
                 <i class="fab fa-facebook-f text-white"></i>
               </a>
-              <a href="https://www.youtube.com/" class="w-10 h-10 bg-gray-800 hover:bg-red-500 flex items-center justify-center transition-colors">
+              <a href="https://www.youtube.com/@inkdistrict" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-10 h-10 bg-gray-800 hover:bg-red-500 flex items-center justify-center transition-colors">
                 <i class="fab fa-youtube text-white"></i>
               </a>
-              <a href="https://www.tiktok.com/" class="w-10 h-10 bg-gray-800 hover:bg-red-500 flex items-center justify-center transition-colors">
+              <a href="https://www.tiktok.com/@inkdistrict" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-10 h-10 bg-gray-800 hover:bg-red-500 flex items-center justify-center transition-colors">
                 <i class="fab fa-tiktok text-white"></i>
               </a>
             </div>
@@ -716,43 +531,6 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
   </div>
 </section>
-
-<script>
-document.getElementById('whatsappForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  
-  // Substitua pelo número do WhatsApp do seu estúdio (apenas números, sem espaços ou caracteres especiais)
-  const whatsappNumber = '5511988888888'; 
-  
-  // Coletando os dados do formulário
-  const name = encodeURIComponent(document.getElementById('name').value);
-  const phone = encodeURIComponent(document.getElementById('phone').value);
-  const tattooType = encodeURIComponent(document.getElementById('tattooType').value);
-  const bodyPart = encodeURIComponent(document.getElementById('bodyPart').value);
-  const size = encodeURIComponent(document.getElementById('size').value);
-  const message = encodeURIComponent(document.getElementById('message').value);
-  
-  // Criando a mensagem formatada
-  const formattedMessage = `
-  *NOVA CONSULTA PARA TATUAGEM*%0A%0A
-  *Nome:* ${name}%0A
-  *WhatsApp:* ${phone}%0A%0A
-  *Detalhes da Tatuagem:*%0A
-  - *Tipo:* ${tattooType}%0A
-  - *Local no corpo:* ${bodyPart}%0A
-  - *Tamanho aproximado:* ${size}%0A%0A
-  *Ideia/Descrição:*%0A${message}%0A%0A
-  _Esta mensagem foi enviada através do site INK DISTRICT_
-  `;
-  
-  // Gerando o link do WhatsApp
-  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${formattedMessage}`;
-  
-  // Abrindo o WhatsApp
-  window.open(whatsappUrl, '_blank');
-});
-</script>
-
 
   <!-- Footer -->
   <footer class="bg-black border-t border-gray-800 py-12">
@@ -765,14 +543,14 @@ document.getElementById('whatsappForm').addEventListener('submit', function(e) {
           </div>
           <p class="text-gray-500 text-sm mt-2">Arte que marca para sempre.</p>
         </div>
-        
+
         <div class="flex flex-col items-center md:items-end">
           <div class="flex space-x-6 mb-4">
-            <a href="" class="text-gray-400 hover:text-red-500 transition-colors">Termos de Serviço</a>
-            <a href="" class="text-gray-400 hover:text-red-500 transition-colors">Política de Privacidade</a>
-            <a href="" class="text-gray-400 hover:text-red-500 transition-colors">FAQ</a>
+            <a href="#" class="text-gray-400 hover:text-red-500 transition-colors">Termos de Serviço</a>
+            <a href="#" class="text-gray-400 hover:text-red-500 transition-colors">Política de Privacidade</a>
+            <a href="#" class="text-gray-400 hover:text-red-500 transition-colors">FAQ</a>
           </div>
-          <p class="text-gray-500 text-sm">&copy; 2025 David Ribeiro. Todos os direitos reservados.</p>
+          <p class="text-gray-500 text-sm">&copy; 2025 INK DISTRICT. Todos os direitos reservados.</p>
         </div>
       </div>
     </div>
@@ -780,12 +558,14 @@ document.getElementById('whatsappForm').addEventListener('submit', function(e) {
 
   <!-- Botão do WhatsApp -->
  <!-- Botão do WhatsApp Flutuante -->
-<a href="https://wa.me/5511999999999?text=Olá%20INK%20DISTRICT,%20gostaria%20de%20agendar%20uma%20consulta%20para%20tatuagem!" 
+<a href="https://wa.me/5511988888888?text=Olá%20INK%20DISTRICT,%20gostaria%20de%20agendar%20uma%20consulta%20para%20tatuagem!"
    class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition-all transform hover:scale-110 z-50"
    target="_blank"
-   rel="noopener noreferrer">
+   rel="noopener noreferrer"
+   aria-label="Agendar via WhatsApp">
     <i class="fab fa-whatsapp text-2xl"></i>
 </a>
 
+<script src="js/main.js"></script>
 </body>
 </html>
