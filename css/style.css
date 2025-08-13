@@ -1,0 +1,133 @@
+:root {
+  --primary: #ff2a2a;
+  --secondary: #1a1a1a;
+}
+body {
+  font-family: 'Archivo', sans-serif;
+  background-color: #0a0a0a;
+  color: #e5e5e5;
+}
+.font-title {
+  font-family: 'Archivo Black', sans-serif;
+}
+.text-stroke {
+  -webkit-text-stroke: 1px var(--primary);
+  color: transparent;
+}
+.skew-section {
+  transform: skewY(-3deg);
+}
+.skew-content {
+  transform: skewY(3deg);
+}
+.grain-overlay {
+  position: relative;
+}
+.grain-overlay::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100" height="100" filter="url(%23noise)" opacity="0.05"/></svg>');
+  pointer-events: none;
+  z-index: 1;
+}
+.tattoo-card {
+  transition: all 0.3s ease;
+  border: 1px solid #333;
+}
+.tattoo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(255, 42, 42, 0.2);
+  border-color: var(--primary);
+}
+.ink-splatter {
+  position: absolute;
+  opacity: 0.1;
+  z-index: 0;
+}
+.bg-skull {
+  background-image: url('../img/estudio.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+/* Estilos do menu mobile lateral */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -50%;
+  width: 50%;
+  height: 100vh;
+  background: rgba(10, 10, 10, 0.98);
+  backdrop-filter: blur(10px);
+  border-left: 1px solid #333;
+  z-index: 100;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.mobile-menu.open {
+  transform: translateX(-100%);
+}
+.mobile-menu-link {
+  position: relative;
+  transition: all 0.3s ease;
+}
+.mobile-menu-link::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #ff2a2a;
+  transition: width 0.3s ease;
+}
+.mobile-menu-link:hover::after {
+  width: 100%;
+}
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 99;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.menu-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+.hamburger {
+  transition: all 0.3s ease;
+}
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* Portfolio item animation */
+.portfolio-item {
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.portfolio-item.hiding {
+  opacity: 0;
+  transform: scale(0.95);
+}
